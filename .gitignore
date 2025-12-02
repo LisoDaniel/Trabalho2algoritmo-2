@@ -1,0 +1,13 @@
+# Pastas pesadas do Python
+venv/
+__pycache__/
+*.pyc
+
+# Pastas pesadas do React/Node
+node_modules/
+dist/
+build/
+
+# Arquivos de sistema e ambiente
+.DS_Store
+.env
