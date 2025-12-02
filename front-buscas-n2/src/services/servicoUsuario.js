@@ -1,5 +1,5 @@
 // Serviço para lidar com chamadas de API
-const API_URL = 'http://localhost:5000';
+const API_URL = 'https://trabalho2algoritmo-2.onrender.com';
 
 export const buscarUsuarios = async (termo, pagina = 1, limite = 4) => {
     try {
